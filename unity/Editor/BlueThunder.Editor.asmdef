@@ -1,0 +1,2 @@
+{ "name": "BlueThunder.Editor", "references": ["Blueprinter.Editor", "UnityEngine.UI", "Unity.TextMeshPro"], "includePlatforms": ["Editor"], "autoReferenced": true,
+  "overrideReferences": true, "precompiledReferences": ["Assembly-CSharp.dll", "Assembly-CSharp-firstpass.dll", "UniTask.dll", "Mirage.dll", "Newtonsoft.Json.dll"] }
