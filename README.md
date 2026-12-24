@@ -28,3 +28,5 @@ In multiplayer, everyone should have the same two files.
 ## Known issues
 - Long freezes have been seen after firing several net pods. The cause is still being looked into.
 - The C.O.W.'s flight to its target is still being tested.
+
+Model was sourced from https://www.cgtrader.com/3d-print-models/games-toys/toy/blue-thunder-helicopter, i purchased the model 
