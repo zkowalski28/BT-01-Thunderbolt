@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><LangVersion>9.0</LangVersion><AssemblyName>BlueThunder_Pontoons</AssemblyName><Version>1.2.0</Version><DebugType>none</DebugType><NoWarn>MSB3277;CS1701</NoWarn><Game>C:/Program Files (x86)/Steam/steamapps/common/Nuclear Option</Game></PropertyGroup>
+ <ItemGroup>
+  <Reference Include="$(Game)/BepInEx/core/BepInEx.dll" Private="false"/><Reference Include="$(Game)/BepInEx/core/0Harmony.dll" Private="false"/>
+  <Reference Include="$(Game)/NuclearOption_Data/Managed/*.dll" Exclude="$(Game)/NuclearOption_Data/Managed/System*.dll;$(Game)/NuclearOption_Data/Managed/mscorlib.dll;$(Game)/NuclearOption_Data/Managed/netstandard.dll;$(Game)/NuclearOption_Data/Managed/Microsoft*.dll;$(Game)/NuclearOption_Data/Managed/Mono*.dll" Private="false"/>
+ </ItemGroup>
+</Project>
